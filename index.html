@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Мой первый сайт</title>
+
+    <style>
+        .card img {
+    width: 100%;
+    max-width: 250px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+        img {
+    max-width: 90%;
+    width: 500px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            text-align: center;
+        }
+
+        header {
+            background: #222;
+            padding: 20px;
+        }
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: #00aaff;
+        }
+
+        section {
+            padding: 60px 20px;
+        }
+
+        .hero {
+            background: white;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 15px 30px;
+            background: #222;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        .button:hover {
+            background: #00aaff;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            width: 250px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        form {
+            width: 90%;
+            max-width: 500px;
+            margin: 30px auto;
+        }
+
+        form input,
+        form textarea {
+            display: block;
+            width: 100%;
+            box-sizing: border-box;
+            padding: 15px;
+            margin: 12px 0;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        form textarea {
+            height: 120px;
+        }
+
+        form button {
+            width: 100%;
+            padding: 15px;
+            margin-top: 5px;
+            background: #222;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background: #00aaff;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 12px 0;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Мой бизнес</div>
+
+        <nav>
+            <a href="#home">Главная</a>
+            <a href="#services">Услуги</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <img src="photo.jpg" alt="Фото">
+        <h1>Сайты для вашего бизнеса</h1>
+        <a href="#contacts" class="button">Заказать сайт</a>
+        <p>Современные сайты для бизнеса и частных клиентов</p>
+    </section>
+
+    <section id="services">
+        <h2>Наши услуги</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="card">
+    <img src="photo.jpg" alt="Создание сайта">
+
+    <h3>Создание сайта</h3>
+
+    <p>Современный сайт для вашего бизнеса.</p>
+
+    <h4>Цена: от 1000 грн</h4>
+
+    <a href="#contacts" class="button">Заказать</a>
+</div>
+                <h3>Создание сайта</h3>
+                <p>Современный сайт для вашего бизнеса</p>
+            
+            </div>
+
+            <div class="card">
+                <h3>Сайт для бизнеса</h3>
+                <p>Представление услуг и привлечение клиентов.</p>
+            </div>
+
+            <div class="card">
+                <h3>Обновление сайта</h3>
+                <p>Изменение дизайна и добавление новых разделов.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contacts">
+        <h2>Оставить заявку</h2>
+
+        <p>Заполните форму, и мы свяжемся с вами.</p>
+
+        <form onsubmit="sendForm(event)">
+
+            <input type="text" placeholder="Ваше имя">
+
+            <input type="tel" placeholder="Ваш телефон">
+
+            <textarea placeholder="Ваше сообщение"></textarea>
+
+            <button type="submit">
+                Отправить заявку
+            </button>
+
+        </form>
+    </section>
+
+    <script>
+        function sendForm(event) {
+            event.preventDefault();
+
+            alert("Спасибо! Ваша заявка отправлена.");
+
+            event.target.reset();
+        }
+    </script>
+
+</body>
+</html>
